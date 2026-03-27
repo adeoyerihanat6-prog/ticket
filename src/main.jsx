@@ -8,7 +8,7 @@ import MyContext from './MyContext.jsx';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
  <MyContext>
-<BrowserRouter>
+<BrowserRouter basename="/ticket">
     <App />
     </BrowserRouter>
  </MyContext>

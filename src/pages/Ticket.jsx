@@ -18,7 +18,7 @@ const Ticket = () => {
             <li>✔️Event badge</li>
           </ul>
          </div>
-         <div className='bg-purple-600 text-white rounded-2xl shadow-2xl shadow-purple-500/50 w-full scale-105 transition p-6 relative md:w-80 hover:shadow-purple-400/80  duration-300 '>
+         <div className='bg-purple-600  text-white rounded-2xl shadow-2xl shadow-purple-500/50 w-full scale-105 transition p-6 relative md:w-80 hover:shadow-purple-400/80  duration-300 '>
 
           <span className='absolute -top-3 right-4 bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded-full shadow-yellow-300/70 shadow-lg'>MOST POPULAR</span>
            <h2 className='text-2xl font-bold text-blue-600'>

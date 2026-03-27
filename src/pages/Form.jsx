@@ -1,12 +1,13 @@
 import React from 'react'
 import { Navigate, useNavigate } from 'react-router-dom'
+import { useState } from 'react'
 
 const Form = () => {
   const navigate = useNavigate()
 
-  const [name, setName] = React.useState("")
-  const [email, setEmail] = React.useState("")
-  const [phone, setPhone] = React.useState("")
+  const [name, setName] = useState("")
+  const [email, setEmail] = useState("")
+  const [phone, setPhone] = useState("")
   
 
   const [error , setError] = React.useState({
@@ -91,7 +92,7 @@ const Form = () => {
               localStorage.removeItem("total")
               localStorage.removeItem("quantity")
             }, 5000)
-             navigate("/confirmation")
+            navigate("/confirmation")
            
            }
           }} className="w-full bg-blue-600 text-white py-2 rounded-lg">
